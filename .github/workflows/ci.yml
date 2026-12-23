@@ -1,0 +1,42 @@
+name: Android CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    name: Unit Tests, Audit & Debug Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Verify zero Google / WebView source dependencies
+        run: |
+          if grep -rnE 'android\.webkit|androidx\.webkit|com\.google\.android\.gms|com\.google\.firebase' app/src; then
+            echo "Forbidden external WebView/GMS/Firebase reference detected!"
+            exit 1
+          fi
+
+      - name: Grant Gradle wrapper execute permission
+        run: chmod +x gradlew
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest --console=plain
+
+      - name: Build debug APKs
+        run: ./gradlew assembleDebug --console=plain

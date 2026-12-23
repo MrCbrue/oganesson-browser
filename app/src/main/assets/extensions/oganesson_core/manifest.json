@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Oganesson Core",
+  "version": "2.1.0",
+  "description": "Built-in Oganesson Shields ad/tracker blocker, Tor SOCKS5 proxy router, and Reader Mode extractor.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "oganesson-core@oganesson.browser"
+    }
+  },
+  "permissions": [
+    "geckoViewAddons",
+    "nativeMessaging",
+    "proxy",
+    "webRequest",
+    "webRequestBlocking",
+    "tabs",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

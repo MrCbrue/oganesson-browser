@@ -1,0 +1,29 @@
+# Gradle & Kotlin build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & IDE files
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Signing secrets (NEVER commit!)
+keystore/
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Compiled binaries
+*.apk
+*.aab
+*.apks
+SHA256SUMS.txt

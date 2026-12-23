@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Oganesson atomic orbital rings (element 118) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF8B5CF6"
+        android:strokeWidth="2.8"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="2.4"
+        android:pathData="M24,54 A30,13 0 1,1 84,54 A30,13 0 1,1 24,54 Z" />
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="60">
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FFC084FC"
+            android:strokeWidth="2.4"
+            android:pathData="M24,54 A30,13 0 1,1 84,54 A30,13 0 1,1 24,54 Z" />
+    </group>
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="120">
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FF38BDF8"
+            android:strokeWidth="2.4"
+            android:pathData="M24,54 A30,13 0 1,1 84,54 A30,13 0 1,1 24,54 Z" />
+    </group>
+    <!-- Glowing nucleus -->
+    <path
+        android:fillColor="#4422D3EE"
+        android:pathData="M54,41 A13,13 0 1,1 53.99,41 Z" />
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M54,46 A8,8 0 1,1 53.99,46 Z" />
+    <!-- Valence electrons -->
+    <path
+        android:fillColor="#FF22D3EE"
+        android:pathData="M84,51 A3,3 0 1,1 83.99,51 Z" />
+    <path
+        android:fillColor="#FFC084FC"
+        android:pathData="M39,25 A3,3 0 1,1 38.99,25 Z" />
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M69,80 A3,3 0 1,1 68.99,80 Z" />
+</vector>
